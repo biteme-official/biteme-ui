@@ -1,0 +1,12 @@
+{
+  "name": "biteme-tools",
+  "description": "바잇미 사내 Claude Code 플러그인",
+  "owner": { "name": "바잇미 전략기획팀" },
+  "plugins": [
+    {
+      "name": "biteme-ui",
+      "source": "./plugins/biteme-ui",
+      "description": "바잇미 사내 웹툴 디자인 가이드(바잇미형) 스킬"
+    }
+  ]
+}
