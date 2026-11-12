@@ -1,5 +1,5 @@
 /* 바잇미 업무툴 디자인 토큰 v3 · 바잇미형 (2026-11-12)
- * 각진 흑백 + 촘촘, 주 버튼만 주황. 버튼 주황 톤은 확정 대기(지금 값 = 중간 주황). 모든 사내 툴은 이 파일의 토큰만 쓴다. 색 hex를 컴포넌트에 직접 쓰지 않는다.
+ * 각진 흑백 + 촘촘, 주 버튼만 주황. 버튼 주황은 중간 주황 #E86518로 확정(11/12). 모든 사내 툴은 이 파일의 토큰만 쓴다. 색 hex를 컴포넌트에 직접 쓰지 않는다.
  * 글꼴: SUIT — <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css">
  *   (외부 CDN이 막힌 곳은 SUIT woff2를 프로젝트에 넣고 @font-face로 연결. SUIT는 숫자 폭 맞춤(tnum) 지원)
  * v1(토스형: 파랑 버튼·회색 바탕·둥근 면)에서 바뀜. 결정 기록은 SKILL.md 맨 아래.
@@ -37,7 +37,7 @@
   --bm-on-inverse:#FFFFFF;
 
   /* ── 행동 색: 주 버튼 = 주황 하나 ── 상태·선택 표시·글자색·차트에 쓰지 않는다. 선택 표시는 검정 */
-  --bm-primary:       #E86518;  /* 확정 대기: 당근 #FF6F0F / 중간 #E86518 / 진한 #C2560F */
+  --bm-primary:       #E86518;  /* 중간 주황 (11/12 확정) */
   --bm-primary-hover: #C24F0C;
   --bm-on-primary:    #FFFFFF;  /* 대비 3.3:1 → 버튼 글자 600 이상 */
   --bm-primary-text:  #000000;  /* 텍스트 버튼(밑줄) */
