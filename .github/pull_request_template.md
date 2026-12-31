@@ -6,6 +6,7 @@
 
 ## 어디가 바뀌나요
 - [ ] SKILL.md (규칙)
+- [ ] purposes/*.md (용도별 가이드)
 - [ ] tokens.css (색·크기 값)
 - [ ] format.js (숫자 표기)
 

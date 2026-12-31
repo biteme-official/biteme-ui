@@ -1,12 +1,14 @@
 # biteme-ui
 
-바잇미 사내 웹툴 공통 디자인 가이드(바잇미형)를 Claude Code 스킬로 묶은 레포예요.
+바잇미 사내 웹툴·보고 화면 공통 디자인 가이드(바잇미형 v4)를 Claude Code 스킬로 묶은 레포예요.
+공통 규칙 하나와 용도별 가이드 네 개(인사이트 보고서, 1/2안 결정, 대시보드, 프로덕트 툴)로 되어 있어요.
 "사내 툴 화면 만들어줘", "대시보드 UI", "바잇미형으로" 같은 요청에 Claude가 이 규칙대로 화면을 만들어요.
 
 - 눈으로 보는 가이드: https://claude.ai/artifact/5enBZCwTHzndQ8QpHKKviU
 - 규칙 원문: `plugins/biteme-ui/skills/biteme-ui/SKILL.md`
 - 색·크기 값: `plugins/biteme-ui/skills/biteme-ui/tokens.css`
 - 숫자 표기: `plugins/biteme-ui/skills/biteme-ui/format.js`
+- 용도별 가이드: `plugins/biteme-ui/skills/biteme-ui/purposes/` (report 인사이트 보고서 · decision 1/2안 결정 · dashboard 대시보드 · product 작업 툴)
 
 ## 설치 (처음 한 번)
 
@@ -48,7 +50,7 @@ GitHub를 쓰지 않아도 돼요. 가이드 페이지(https://claude.ai/artifac
 
 ## 직접 고칠 때 (PR)
 
-1. 브랜치를 만들어 `SKILL.md` / `tokens.css` / `format.js`를 고쳐요.
+1. 브랜치를 만들어 `SKILL.md` / `purposes/*.md` / `tokens.css` / `format.js`를 고쳐요.
 2. PR 양식(무엇을·왜·캡처)을 채워 올려요.
 3. 관리자가 승인·머지하면 팀원은 업데이트 명령으로 받아요.
 
