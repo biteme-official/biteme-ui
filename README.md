@@ -12,21 +12,14 @@
 
 ## 설치 (처음 한 번)
 
-GitHub 로그인이 필요해요. 터미널에서 한 번만:
+GitHub 로그인은 필요 없어요. PC에 Git만 있으면 돼요. Claude Code 안에서 한 줄씩:
 
 ```
-gh auth login
-gh auth setup-git
-```
-
-Claude Code 안에서:
-
-```
-/plugin marketplace add biteme-official/biteme-ui
+/plugin marketplace add https://github.com/biteme-official/biteme-ui.git
 /plugin install biteme-ui@biteme-tools
 ```
 
-GitHub SSH 키가 없는 PC라면 환경변수 `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1`을 켜 두세요.
+설치 후 Claude Code를 껐다 켜면 적용돼요.
 
 ## 업데이트
 
