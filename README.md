@@ -23,8 +23,11 @@ GitHub 로그인은 필요 없어요. PC에 Git만 있으면 돼요. Claude Code
 
 ## 업데이트
 
+터미널에서 두 줄 모두 실행한 뒤 Claude Code를 껐다 켜요. 첫 줄만 하면 설치된 스킬은 그대로예요.
+
 ```
-/plugin marketplace update biteme-tools
+claude plugin marketplace update biteme-tools
+claude plugin update biteme-ui@biteme-tools
 ```
 
 `/plugin` → Marketplaces → biteme-tools → Enable auto-update 를 켜면 자동으로 받아요.
